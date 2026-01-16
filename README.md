@@ -1,8 +1,8 @@
-# NEXTMind – Nextcloud Talk Integration Platform
+# NEXTMind – Nextcloud Integration 
 
 ## Overview
 
-NEXTMind is an **enterprise-grade** integration platform that enhances Nextcloud Talk with an intelligent floating chat widget, seamless messaging capabilities, and AI-powered assistance. It delivers a modern, iOS-inspired user experience that integrates natively with existing Nextcloud infrastructure for unified collaboration across web and mobile environments.
+NEXTMind is an integration that enhances Nextcloud with an intelligent floating chat widget, seamless messaging capabilities, and AI-powered assistance. It delivers a modern, iOS-inspired user experience that integrates natively with existing Nextcloud infrastructure for unified collaboration across web and mobile environments.
 
 ## Key Features
 
